@@ -1,0 +1,164 @@
+[
+  [
+    "ch01.md",
+    1,
+    "Why RAG Exists \u2014 LLM Limitations and the RAG Answer",
+    "FOUNDATIONS"
+  ],
+  [
+    "ch02.md",
+    2,
+    "RAG Architecture \u2014 The Two Lifecycles",
+    "FOUNDATIONS"
+  ],
+  [
+    "ch03.md",
+    3,
+    "Ingestion and Parsing \u2014 Where Production RAG Fails",
+    "THE INDEXING PIPELINE"
+  ],
+  [
+    "ch04.md",
+    4,
+    "Chunking Strategies",
+    "THE INDEXING PIPELINE"
+  ],
+  [
+    "ch05.md",
+    5,
+    "Embeddings \u2014 Mechanism, Selection, and Fine-Tuning",
+    "THE INDEXING PIPELINE"
+  ],
+  [
+    "ch06.md",
+    6,
+    "Vector Stores and ANN Search",
+    "THE INDEXING PIPELINE"
+  ],
+  [
+    "ch07.md",
+    7,
+    "Hybrid Search and Fusion",
+    "THE RETRIEVAL PIPELINE"
+  ],
+  [
+    "ch08.md",
+    8,
+    "Reranking and Two-Stage Retrieval",
+    "THE RETRIEVAL PIPELINE"
+  ],
+  [
+    "ch09.md",
+    9,
+    "Query Transformation",
+    "THE RETRIEVAL PIPELINE"
+  ],
+  [
+    "ch10.md",
+    10,
+    "Context Assembly and Grounded Prompting",
+    "GENERATION"
+  ],
+  [
+    "ch11.md",
+    11,
+    "Faithfulness, Hallucination, Abstention, and Citations",
+    "GENERATION"
+  ],
+  [
+    "ch12.md",
+    12,
+    "Self-RAG",
+    "ADVANCED RAG PATTERNS"
+  ],
+  [
+    "ch13.md",
+    13,
+    "Corrective RAG (CRAG)",
+    "ADVANCED RAG PATTERNS"
+  ],
+  [
+    "ch14.md",
+    14,
+    "Agentic RAG",
+    "ADVANCED RAG PATTERNS"
+  ],
+  [
+    "ch15.md",
+    15,
+    "GraphRAG",
+    "ADVANCED RAG PATTERNS"
+  ],
+  [
+    "ch16.md",
+    16,
+    "Other Advanced Patterns \u2014 RAPTOR, Multi-hop, Multimodal, Memory, RAFT, CAG",
+    "ADVANCED RAG PATTERNS"
+  ],
+  [
+    "ch17.md",
+    17,
+    "Evaluating RAG \u2014 Metrics, Golden Sets, LLM-as-Judge, CI",
+    "EVALUATION"
+  ],
+  [
+    "ch18.md",
+    18,
+    "System Design \u2014 Production RAG Architecture",
+    "PRODUCTION"
+  ],
+  [
+    "ch19.md",
+    19,
+    "Index Operations \u2014 Freshness, Incremental Updates, Blue/Green, Drift",
+    "PRODUCTION"
+  ],
+  [
+    "ch20.md",
+    20,
+    "Latency, Cost, Caching, and Routing",
+    "PRODUCTION"
+  ],
+  [
+    "ch21.md",
+    21,
+    "Security, Access Control, and Compliance",
+    "PRODUCTION"
+  ],
+  [
+    "ch22.md",
+    22,
+    "Multilingual and Multi-Region RAG",
+    "PRODUCTION"
+  ],
+  [
+    "ch23.md",
+    23,
+    "The Scenario/Debug Playbook",
+    "INTERVIEW MASTERY"
+  ],
+  [
+    "ch24.md",
+    24,
+    "Why Candidates Fail, the Build Order, and the Rapid-Fire Glossary",
+    "INTERVIEW MASTERY"
+  ],
+  [
+    "ch25.md",
+    25,
+    "Enterprise RAG \u2014 Case Study and the Design Round",
+    "INTERVIEW MASTERY"
+  ],
+  [
+    "ch26.md",
+    26,
+    "Case Study Workbook \u2014 Four Design Rounds, Worked",
+    "INTERVIEW MASTERY"
+  ],
+  [
+    "ch27.md",
+    27,
+    "Production Case Study \u2014 How We Built an Enterprise Multilingual Support Chatbot on AWS",
+    "INTERVIEW MASTERY"
+  ]
+]
