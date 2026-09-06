@@ -2,19 +2,19 @@
   [
     "ch01.md",
     1,
-    "Why RAG Exists \u2014 LLM Limitations and the RAG Answer",
+    "Why RAG Exists — LLM Limitations and the RAG Answer",
     "FOUNDATIONS"
   ],
   [
     "ch02.md",
     2,
-    "RAG Architecture \u2014 The Two Lifecycles",
+    "RAG Architecture — The Two Lifecycles",
     "FOUNDATIONS"
   ],
   [
     "ch03.md",
     3,
-    "Ingestion and Parsing \u2014 Where Production RAG Fails",
+    "Ingestion and Parsing — Where Production RAG Fails",
     "THE INDEXING PIPELINE"
   ],
   [
@@ -26,7 +26,7 @@
   [
     "ch05.md",
     5,
-    "Embeddings \u2014 Mechanism, Selection, and Fine-Tuning",
+    "Embeddings — Mechanism, Selection, and Fine-Tuning",
     "THE INDEXING PIPELINE"
   ],
   [
@@ -92,25 +92,25 @@
   [
     "ch16.md",
     16,
-    "Other Advanced Patterns \u2014 RAPTOR, Multi-hop, Multimodal, Memory, RAFT, CAG",
+    "Other Advanced Patterns — RAPTOR, Multi-hop, Multimodal, Memory, RAFT, CAG",
     "ADVANCED RAG PATTERNS"
   ],
   [
     "ch17.md",
     17,
-    "Evaluating RAG \u2014 Metrics, Golden Sets, LLM-as-Judge, CI",
+    "Evaluating RAG — Metrics, Golden Sets, LLM-as-Judge, CI",
     "EVALUATION"
   ],
   [
     "ch18.md",
     18,
-    "System Design \u2014 Production RAG Architecture",
+    "System Design — Production RAG Architecture",
     "PRODUCTION"
   ],
   [
     "ch19.md",
     19,
-    "Index Operations \u2014 Freshness, Incremental Updates, Blue/Green, Drift",
+    "Index Operations — Freshness, Incremental Updates, Blue/Green, Drift",
     "PRODUCTION"
   ],
   [
@@ -146,19 +146,25 @@
   [
     "ch25.md",
     25,
-    "Enterprise RAG \u2014 Case Study and the Design Round",
+    "Enterprise RAG — Case Study and the Design Round",
     "INTERVIEW MASTERY"
   ],
   [
     "ch26.md",
     26,
-    "Case Study Workbook \u2014 Four Design Rounds, Worked",
+    "Case Study Workbook — Four Design Rounds, Worked",
     "INTERVIEW MASTERY"
   ],
   [
     "ch27.md",
     27,
-    "Production Case Study \u2014 How We Built an Enterprise Multilingual Support Chatbot on AWS",
+    "Production Case Study — How We Built an Enterprise Multilingual Support Chatbot on AWS",
     "INTERVIEW MASTERY"
+  ],
+  [
+    "ch28.md",
+    28,
+    "Building an AI Agent Memory Platform",
+    "BONUS"
   ]
 ]

@@ -42,11 +42,12 @@ PART_LABELS = {
     "EVALUATION": "Part VI — Evaluation",
     "PRODUCTION": "Part VII — Production",
     "INTERVIEW MASTERY": "Part VIII — Interview Mastery",
+    "BONUS": "Bonus",
 }
 
 CHAPTER_ORDER = [("00-overview.md", "Overview", "Book Overview", "Start Here")]
 for fname, num, title, part_raw in _MANIFEST:
-    label = f"Lesson {num}"
+    label = "Bonus" if part_raw == "BONUS" else f"Lesson {num}"
     module = PART_LABELS.get(part_raw, part_raw or "")
     CHAPTER_ORDER.append((fname, label, title, module))
 
@@ -60,8 +61,8 @@ FREE_BANNER = """<div class="free-banner">
   <p style="margin:0;font-size:1rem;line-height:1.6;">
     🎉 After a lot of demand and DMs asking for this book, I've decided to make
     <strong>The RAG Architect's Handbook</strong> free to read, right here, in full.
-    All 27 lessons, no paywall. If it helps you, sharing it with someone who's
-    prepping RAG interviews is the best thanks I could ask for.
+    All 27 lessons plus a bonus capstone, no paywall. If it helps you, sharing it
+    with someone who's prepping RAG interviews is the best thanks I could ask for.
   </p>
 </div>"""
 
