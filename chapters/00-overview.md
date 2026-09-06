@@ -52,50 +52,35 @@ This is written to work two ways — cover to cover, or as a reference you jump 
 
 ## Table of Contents
 
-**Part I — Foundations**
-- Lesson 1: Why RAG Exists — LLM Limitations and the RAG Answer
-- Lesson 2: RAG Architecture — The Two Lifecycles
-
-**Part II — The Indexing Pipeline**
-- Lesson 3: Ingestion and Parsing — Where Production RAG Fails
-- Lesson 4: Chunking Strategies
-- Lesson 5: Embeddings — Mechanism, Selection, and Fine-Tuning
-- Lesson 6: Vector Stores and ANN Search
-
-**Part III — The Retrieval Pipeline**
-- Lesson 7: Hybrid Search and Fusion
-- Lesson 8: Reranking and Two-Stage Retrieval
-- Lesson 9: Query Transformation
-
-**Part IV — Generation**
-- Lesson 10: Context Assembly and Grounded Prompting
-- Lesson 11: Faithfulness, Hallucination, Abstention, and Citations
-
-**Part V — Advanced RAG Patterns**
-- Lesson 12: Self-RAG
-- Lesson 13: Corrective RAG (CRAG)
-- Lesson 14: Agentic RAG
-- Lesson 15: GraphRAG
-- Lesson 16: Other Advanced Patterns — RAPTOR, Multi-hop, Multimodal, Memory, RAFT, CAG
-
-**Part VI — Evaluation**
-- Lesson 17: Evaluating RAG — Metrics, Golden Sets, LLM-as-Judge, CI
-
-**Part VII — Production**
-- Lesson 18: System Design — Production RAG Architecture
-- Lesson 19: Index Operations — Freshness, Incremental Updates, Blue/Green, Drift
-- Lesson 20: Latency, Cost, Caching, and Routing
-- Lesson 21: Security, Access Control, and Compliance
-- Lesson 22: Multilingual and Multi-Region RAG
-
-**Part VIII — Interview Mastery**
-- Lesson 23: The Scenario/Debug Playbook
-- Lesson 24: Why Candidates Fail, the Build Order, and the Rapid-Fire Glossary
-- Lesson 25: Enterprise RAG — Case Study and the Design Round
-- Lesson 26: Case Study Workbook — Four Design Rounds, Worked
-- Lesson 27: Production Case Study — How We Built an Enterprise Multilingual Support Chatbot on AWS
-
-**🚀 Bonus — Capstone**
-- Lesson 28: Building an AI Agent Memory Platform — from architecture to a shipped product
+| Part | Lesson | Title |
+|---|---|---|
+| Part I — Foundations | 1 | Why RAG Exists — LLM Limitations and the RAG Answer |
+| | 2 | RAG Architecture — The Two Lifecycles |
+| Part II — The Indexing Pipeline | 3 | Ingestion and Parsing — Where Production RAG Fails |
+| | 4 | Chunking Strategies |
+| | 5 | Embeddings — Mechanism, Selection, and Fine-Tuning |
+| | 6 | Vector Stores and ANN Search |
+| Part III — The Retrieval Pipeline | 7 | Hybrid Search and Fusion |
+| | 8 | Reranking and Two-Stage Retrieval |
+| | 9 | Query Transformation |
+| Part IV — Generation | 10 | Context Assembly and Grounded Prompting |
+| | 11 | Faithfulness, Hallucination, Abstention, and Citations |
+| Part V — Advanced RAG Patterns | 12 | Self-RAG |
+| | 13 | Corrective RAG (CRAG) |
+| | 14 | Agentic RAG |
+| | 15 | GraphRAG |
+| | 16 | Other Advanced Patterns — RAPTOR, Multi-hop, Multimodal, Memory, RAFT, CAG |
+| Part VI — Evaluation | 17 | Evaluating RAG — Metrics, Golden Sets, LLM-as-Judge, CI |
+| Part VII — Production | 18 | System Design — Production RAG Architecture |
+| | 19 | Index Operations — Freshness, Incremental Updates, Blue/Green, Drift |
+| | 20 | Latency, Cost, Caching, and Routing |
+| | 21 | Security, Access Control, and Compliance |
+| | 22 | Multilingual and Multi-Region RAG |
+| Part VIII — Interview Mastery | 23 | The Scenario/Debug Playbook |
+| | 24 | Why Candidates Fail, the Build Order, and the Rapid-Fire Glossary |
+| | 25 | Enterprise RAG — Case Study and the Design Round |
+| | 26 | Case Study Workbook — Four Design Rounds, Worked |
+| | 27 | Production Case Study — How We Built an Enterprise Multilingual Support Chatbot on AWS |
+| 🚀 Bonus — Capstone | 28 | Building an AI Agent Memory Platform — from architecture to a shipped product |
 
 ---
