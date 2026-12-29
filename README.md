@@ -1,6 +1,6 @@
 # The RAG Architect's Handbook — Free Interactive Reader
 
-**27 lessons, 8 parts.** Retrieval-Augmented Generation from first principles
+**28 lessons, 8 parts.** Retrieval-Augmented Generation from first principles
 to production architecture, advanced patterns (Self-RAG, CRAG, Agentic RAG,
 GraphRAG, RAPTOR), evaluation, and interview mastery — closing with worked
 design rounds and a real production case study (an enterprise multilingual
@@ -35,7 +35,7 @@ candidates, and a spoken one-liner you can deliver under pressure.
 
 ```
 ├── .github/workflows/deploy.yml   (GitHub Pages CI/CD)
-├── chapters/                      (28 markdown files: overview + 27 lessons)
+├── chapters/                      (29 markdown files: overview + 28 lessons)
 ├── reader/                        (build tooling)
 │   ├── build_reader_v2.py         builds index.html from chapters/
 │   ├── reader-base.css
